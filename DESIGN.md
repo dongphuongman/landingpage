@@ -70,7 +70,7 @@ Mỗi màn hình một nút chính; nút trên menu dùng kiểu viền. Biểu 
 - Nhãn 600 đặt trên ô, cách 8px; các ô cách 20px. Ô cao từ 52px, đệm 12×16, ô nhu cầu 4 dòng, kéo dọc được.
 - Mặc định viền 1px `--field`; hover viền ink; focus viền 3px `--focus`; lỗi viền 2px #B3261E, chữ lỗi 600 ngay dưới ô, `aria-invalid` và `aria-describedby`.
 - Kiểm khi bấm gửi; focus nhảy vào ô lỗi đầu tiên; ô đang lỗi được kiểm lại khi gõ.
-- Số điện thoại: bỏ khoảng trắng và `. - ( )`, rồi `+84|84|0` cộng 9–10 chữ số. Email: `a@b.cd`.
+- Số điện thoại: bỏ khoảng trắng và `. - ( )`, rồi `+84|84|0` cộng 9–10 chữ số. Email: `a@b.cd`, tên miền không có hai dấu chấm liền nhau.
 - Dòng lưu ý (nền soft) luôn ngay trên nút gửi.
 - Gửi thành công: biểu mẫu được thay bằng dấu tick 56px, "Cảm ơn bạn" (nhận focus) và một đoạn.
 - Không có `action`, không có `name` trên ô, không lưu gì.
@@ -96,6 +96,7 @@ Nội dung rộng tối đa 1160px (Hỏi đáp 880px). Đầu trang dính, cao 
 - Hình đầu trang và icon là SVG tự vẽ cho bản mẫu này, không có chữ, `aria-hidden`. Không ảnh chụp.
 - Chuyển động: cuộn mượt và nút nhích 0.15s, chỉ khi `prefers-reduced-motion: no-preference`.
 - Nhãn chỉ cho trình đọc màn hình: "Mở menu" / "Đóng menu", "Menu chính", "Menu cuối trang".
+- Dưới 960px, nút menu hiện dấu × khi menu đang mở; menu cao hơn màn hình thì cuộn bên trong. Tắt JavaScript: không có nút menu, menu hiện sẵn và đầu trang không dính.
 - Menu đóng khi chọn mục hoặc bấm Esc. Vùng bấm từ 44px. Tương phản chữ từ 4.5:1.
 
 ## 11. Không làm

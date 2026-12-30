@@ -8,7 +8,7 @@ var form=document.getElementById('form'),done=document.getElementById('done');
 var rules={
 'ho-ten':function(v){return v?'':'Bạn chưa nhập tên.'},
 'lien-he':function(v){if(!v)return 'Bạn chưa nhập số điện thoại hoặc email.';
- var mail=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v),tel=/^(\+84|84|0)\d{9,10}$/.test(v.replace(/[\s.\-()]/g,''));
+ var mail=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)&&!/@.*\.\./.test(v),tel=/^(\+84|84|0)\d{9,10}$/.test(v.replace(/[\s.\-()]/g,''));
  return mail||tel?'':'Bạn kiểm tra lại số điện thoại hoặc email nhé.'},
 'nhu-cau':function(v){return v?'':'Bạn chưa nhập nhu cầu.'}};
 function check(el){var msg=rules[el.id](el.value.trim()),out=document.getElementById(el.id+'-err');out.textContent=msg;out.hidden=!msg;

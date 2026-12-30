@@ -1,6 +1,5 @@
 (function(){
 var btn=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
-document.documentElement.classList.add('js');
 function set(open){btn.setAttribute('aria-expanded',open);btn.setAttribute('aria-label',open?'Đóng menu':'Mở menu');menu.classList.toggle('open',open)}
 btn.addEventListener('click',function(){set(btn.getAttribute('aria-expanded')!=='true')});
 menu.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});

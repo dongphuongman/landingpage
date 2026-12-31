@@ -11,7 +11,7 @@
 |---|---|---|
 | `--bg` | #FBF7F0 | nền trang, đầu trang |
 | `--surface` | #FFFFFF | thẻ, khung minh họa, ô nhập |
-| `--band` | #F3ECDF | nền phần Ba bước, Biểu mẫu |
+| `--band` | #F3ECDF | nền phần Ba bước, Ví dụ theo ngành, Biểu mẫu |
 | `--soft` | #E3F0EA | phần Quyền quyết định, tin của trợ lý, dòng lưu ý, nhãn, hover nút viền |
 | `--ink` | #1D2A26 | chữ chính |
 | `--muted` | #4B5A54 | đoạn phụ, chú thích |
@@ -62,6 +62,7 @@ Mỗi màn hình một nút chính; nút trên menu dùng kiểu viền. Biểu 
 
 ## 7. Thẻ, khung minh họa, câu hỏi
 - Thẻ: nền surface, viền, bóng, đệm 24px; icon 32px nét 1.8, tiêu đề, đoạn muted. Không bấm được nên không có hover.
+- Thẻ ví dụ theo ngành: dùng kiểu Thẻ (icon 32px, H3 tên ngành, đoạn muted), khác thẻ ở phần Ví dụ là không có nhãn.
 - Khung minh họa: đệm 16px (máy tính 24px), đầu khung 600 có vạch dưới, chú thích giữa bên dưới. Nút trong hình là chữ có viền, không focus được.
 - Bảng việc: mỗi việc xếp dọc (việc, người làm, nhãn trạng thái); dòng cột "Việc · Người làm · Trạng thái" ở trên. Vẫn là `table` cho trình đọc màn hình.
 - Câu hỏi: `details/summary`, cao từ 56px, mũi tên xoay khi mở, hover chữ primary, mặc định đóng.
@@ -76,7 +77,7 @@ Mỗi màn hình một nút chính; nút trên menu dùng kiểu viền. Biểu 
 - Không có `action`, không có `name` trên ô, không lưu gì.
 
 ## 9. Màn hình, luồng, bố cục
-Một trang cuộn: Đầu trang → Màn hình đầu → Vấn đề → Ba bước → Tính năng → Quyền quyết định → Ví dụ → Hỏi đáp → Biểu mẫu → Chân trang.
+Một trang cuộn: Đầu trang → Màn hình đầu → Vấn đề → Ba bước → Tính năng → Quyền quyết định → Ví dụ → Ví dụ theo ngành → Hỏi đáp → Biểu mẫu → Chân trang.
 Mọi nút "Đặt lịch xem demo" → Biểu mẫu → (lỗi tại ô) → Cảm ơn. "Xem cách dùng" → Ba bước.
 Trang tĩnh nên không có trạng thái đang tải hay trống; lỗi và thành công chỉ có ở biểu mẫu.
 

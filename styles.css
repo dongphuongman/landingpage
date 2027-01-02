@@ -163,3 +163,23 @@ footer a:hover{text-decoration:underline;text-underline-offset:4px}
 }
 
 :root{--body:"Be Vietnam Pro",sans-serif;--display:"Be Vietnam Pro",sans-serif;--hw:700;--ink:#1d2a26;--muted:#4b5a54;--bg:#fbf7f0;--surface:#fff;--band:#f3ecdf;--soft:#e3f0ea;--line:#e2d9c8;--field:#7d877f;--primary:#0f5c4d;--primary-dark:#0a4338;--on-primary:#fff;--accent:#e9a23b;--focus:#b45309;--foot:#12332c;--rb:12px;--rc:16px;--rn:50%;--shadow:0 8px 24px rgba(29,42,38,.07)}
+/* Mục mới: Từ ý tưởng đến phần mềm chạy thật */
+.flow{background:var(--soft)}
+.path{display:grid;gap:24px}
+.path li{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;row-gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--rc);padding:20px;box-shadow:var(--shadow)}
+.path li+li::before{content:"";position:absolute;left:43px;bottom:calc(100% + 1px);height:24px;border-left:2px dashed var(--primary)}
+.path .no{display:grid;place-items:center;width:48px;height:48px;border:2px solid var(--primary);border-radius:var(--rb);color:var(--primary);font:700 20px var(--display)}
+.path .what{display:contents}
+.path p.say{grid-column:1/-1;color:var(--muted)}
+.path .role{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding-top:16px;border-top:1px solid var(--line);font-size:16px;line-height:1.5}
+.path .role .badge{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--soft)}
+.path .role .icon{width:24px;height:24px}
+.path .role small{display:block;font-size:16px;color:var(--muted)}
+.path .role strong{display:block;font-weight:600}
+@media (min-width:720px){
+ .path li{grid-template-columns:48px minmax(0,1fr) 248px;column-gap:24px;padding:24px}
+ .path li+li::before{left:47px}
+ .path .what{display:block}
+ .path p.say{margin-top:8px}
+ .path .role{grid-column:auto;align-self:stretch;padding:0 0 0 24px;border-top:0;border-left:1px solid var(--line)}
+}

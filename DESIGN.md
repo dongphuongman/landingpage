@@ -12,7 +12,7 @@
 | `--bg` | #FBF7F0 | nền trang, đầu trang |
 | `--surface` | #FFFFFF | thẻ, khung minh họa, ô nhập |
 | `--band` | #F3ECDF | nền phần Ba bước, Ví dụ theo ngành, Biểu mẫu |
-| `--soft` | #E3F0EA | phần Quyền quyết định, tin của trợ lý, dòng lưu ý, nhãn, hover nút viền |
+| `--soft` | #E3F0EA | phần Quyền quyết định, nền mục "Từ ý tưởng đến phần mềm chạy thật", tin của trợ lý, dòng lưu ý, nhãn, hover nút viền |
 | `--ink` | #1D2A26 | chữ chính |
 | `--muted` | #4B5A54 | đoạn phụ, chú thích |
 | `--line` | #E2D9C8 | viền trang trí |
@@ -63,6 +63,7 @@ Mỗi màn hình một nút chính; nút trên menu dùng kiểu viền. Biểu 
 ## 7. Thẻ, khung minh họa, câu hỏi
 - Thẻ: nền surface, viền, bóng, đệm 24px; icon 32px nét 1.8, tiêu đề, đoạn muted. Không bấm được nên không có hover.
 - Thẻ ví dụ theo ngành: dùng kiểu Thẻ (icon 32px, H3 tên ngành, đoạn muted), khác thẻ ở phần Ví dụ là không có nhãn.
+- Thẻ quy trình: thẻ surface, đệm 20px (từ 720px: 24px), cách nhau 24px, nối bằng nét đứt 2px `--primary`. Ô số 48×48, viền 2px `--primary`, bo 12px. Vai trò gồm icon 24px trong vòng tròn `--soft` 48px, nhãn "Phụ trách" `--muted` 16px và tên 600.
 - Khung minh họa: đệm 16px (máy tính 24px), đầu khung 600 có vạch dưới, chú thích giữa bên dưới. Nút trong hình là chữ có viền, không focus được.
 - Bảng việc: mỗi việc xếp dọc (việc, người làm, nhãn trạng thái); dòng cột "Việc · Người làm · Trạng thái" ở trên. Vẫn là `table` cho trình đọc màn hình.
 - Câu hỏi: `details/summary`, cao từ 56px, mũi tên xoay khi mở, hover chữ primary, mặc định đóng.
@@ -77,7 +78,7 @@ Mỗi màn hình một nút chính; nút trên menu dùng kiểu viền. Biểu 
 - Không có `action`, không có `name` trên ô, không lưu gì.
 
 ## 9. Màn hình, luồng, bố cục
-Một trang cuộn: Đầu trang → Màn hình đầu → Vấn đề → Ba bước → Tính năng → Quyền quyết định → Ví dụ → Ví dụ theo ngành → Hỏi đáp → Biểu mẫu → Chân trang.
+Một trang cuộn: Đầu trang → Màn hình đầu → Vấn đề → Ba bước → Tính năng → Quyền quyết định → Ví dụ → Ví dụ theo ngành → Từ ý tưởng đến phần mềm chạy thật → Hỏi đáp → Biểu mẫu → Chân trang.
 Mọi nút "Đặt lịch xem demo" → Biểu mẫu → (lỗi tại ô) → Cảm ơn. "Xem cách dùng" → Ba bước.
 Trang tĩnh nên không có trạng thái đang tải hay trống; lỗi và thành công chỉ có ở biểu mẫu.
 
@@ -89,6 +90,7 @@ Nội dung rộng tối đa 1160px (Hỏi đáp 880px). Đầu trang dính, cao 
 | Màn hình đầu | 1 cột, nút rộng hết, hình bên dưới | 1 cột, nút và liên kết ngang | 2 cột 1.1 : 0.9 |
 | Lưới thẻ | 1 cột | 2 cột | 3 cột |
 | Ba bước | 1 cột | 1 cột | 3 cột |
+| Thẻ quy trình | thẻ xếp một cột | thẻ chia 3 cột (48px, nội dung, 248px) | như 720–959px |
 | Chữ cạnh hình | chữ trên, hình dưới | như trái | 2 cột, đổi bên ở hàng 2 |
 | Biểu mẫu | 1 cột | 1 cột | tiêu đề trái, ô phải |
 | Chân trang | liên kết xếp dọc | xếp ngang | xếp ngang |
